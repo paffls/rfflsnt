@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Profile — RFFLSNT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo">RFFLSNT</a>
+  <button class="nav-toggle" aria-label="Open menu" id="nav-open">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+      <line x1="4" y1="8" x2="20" y2="8"/>
+      <line x1="4" y1="16" x2="20" y2="16"/>
+    </svg>
+  </button>
+</header>
+
+<div class="menu-overlay" id="menu-overlay"></div>
+
+<main class="page">
+  <a href="index.html" class="back-link">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="15 18 9 12 15 6"/></svg>
+    Home
+  </a>
+
+  <div class="avatar-wrap">
+    <label class="avatar avatar-upload" for="avatar-input" title="Click to upload photo">
+      <input type="file" accept="image/*" id="avatar-input" hidden>
+      <div class="avatar-photo" id="avatar-photo"></div>
+      <svg class="avatar-default-icon" id="avatar-default" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+    </label>
+    <span class="avatar-badge" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M3 7h3l2-3h8l2 3h3v13H3z"/><circle cx="12" cy="13" r="4"/></svg>
+    </span>
+  </div>
+  <button type="button" class="avatar-remove" id="avatar-remove" hidden>Remove Photo</button>
+  <h1 class="profile-name" id="display-name">Your Name</h1>
+  <p class="profile-email" id="display-email">your@email.com</p>
+
+  <form id="profile-form">
+    <p class="section-label">About</p>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="p-name">Name</label>
+        <input id="p-name" name="name" type="text" placeholder="Your name" />
+      </div>
+      <div class="field">
+        <label for="p-email">Email</label>
+        <input id="p-email" name="email" type="email" placeholder="your@email.com" />
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="p-bio">Bio</label>
+      <textarea id="p-bio" name="bio" rows="3" placeholder="Your fitness journey..."></textarea>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="p-goal">Goal</label>
+        <input id="p-goal" name="goal" type="text" placeholder="V-taper, mass, etc." />
+      </div>
+      <div class="field">
+        <label for="p-experience">Experience</label>
+        <input id="p-experience" name="experience" type="text" placeholder="Beginner / Intermediate..." />
+      </div>
+    </div>
+
+    <p class="section-label" style="margin-top: 2.4rem;">Physique Goal</p>
+
+    <div class="subcard">
+      <div class="field-row">
+        <div class="field">
+          <label for="p-weight">Target Weight</label>
+          <input id="p-weight" name="targetWeight" type="text" placeholder="e.g. 175 lbs" />
+        </div>
+        <div class="field">
+          <label for="p-bf">Target Body Fat %</label>
+          <input id="p-bf" name="targetBodyFat" type="text" placeholder="e.g. 10%" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="p-style">Physique Style</label>
+        <input id="p-style" name="physiqueStyle" type="text" placeholder="e.g. Classic physique, Men's physique, Aesthetic..." />
+      </div>
+
+      <div class="field">
+        <label for="p-weak">Weak Points to Improve</label>
+        <input id="p-weak" name="weakPoints" type="text" placeholder="e.g. Shoulders, calves, chest width..." />
+      </div>
+
+      <div class="field timeline-field" style="margin-bottom: 0;">
+        <label>Timeline</label>
+        <div class="timeline-control">
+          <div class="timeline-display" id="timeline-display">12 weeks</div>
+          <div class="timeline-row">
+            <button type="button" class="timeline-step" data-delta="-1" aria-label="Decrease by 1 week">−</button>
+            <input type="range" min="1" max="260" value="12" class="timeline-slider" id="timeline-slider" aria-label="Timeline in weeks">
+            <button type="button" class="timeline-step" data-delta="1" aria-label="Increase by 1 week">+</button>
+          </div>
+          <div class="timeline-sub" id="timeline-sub">12 weeks total</div>
+          <input type="hidden" name="timeline" id="timeline-value" value="12">
+        </div>
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary btn-large">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v11a2 2 0 01-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+      Save Profile
+    </button>
+    <p class="fine" id="save-status"></p>
+  </form>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

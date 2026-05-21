@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For You — RFFLSNT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo">RFFLSNT</a>
+  <button class="nav-toggle" aria-label="Open menu" id="nav-open">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+      <line x1="4" y1="8" x2="20" y2="8"/>
+      <line x1="4" y1="16" x2="20" y2="16"/>
+    </svg>
+  </button>
+</header>
+
+<div class="menu-overlay" id="menu-overlay"></div>
+
+<main class="page-wide">
+  <a href="index.html" class="back-link">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="15 18 9 12 15 6"/></svg>
+    Home
+  </a>
+
+  <div class="page-head-center">
+    <h1>For You</h1>
+    <p id="foryou-greeting">Pick a focus. The framework adapts to your goal.</p>
+  </div>
+
+  <section class="foryou-section">
+    <h3>Recommended for your goal</h3>
+    <div class="recipe-grid">
+      <article class="recipe-card">
+        <div class="recipe-img"></div>
+        <div class="recipe-body">
+          <span class="recipe-tag">Framework · Aesthetics</span>
+          <h3>Symmetry Block — Week 1</h3>
+          <p>Start the foundation. Volume tuning for shoulders, back width, and waist taper.</p>
+          <a href="#" class="recipe-link">Open Block →</a>
+        </div>
+      </article>
+
+      <article class="recipe-card">
+        <div class="recipe-img"></div>
+        <div class="recipe-body">
+          <span class="recipe-tag">Nutrition · Reset</span>
+          <h3>Baseline Macros Calculator</h3>
+          <p>Plug in stats. Get your maintenance, cut, and lean-bulk targets in 60 seconds.</p>
+          <a href="#" class="recipe-link">Calculate →</a>
+        </div>
+      </article>
+
+      <article class="recipe-card">
+        <div class="recipe-img"></div>
+        <div class="recipe-body">
+          <span class="recipe-tag">CookBook · Cutting</span>
+          <h3>Garlic Honey Chicken Bowl</h3>
+          <p>520 kcal, 52g protein. The default lean-out staple.</p>
+          <a href="cookbook.html" class="recipe-link">View Recipe →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="foryou-section">
+    <h3>Continue where you left off</h3>
+    <div class="recipe-grid">
+      <article class="recipe-card">
+        <div class="recipe-img"></div>
+        <div class="recipe-body">
+          <span class="recipe-tag">In Progress</span>
+          <h3>Aesthetics Framework</h3>
+          <p>You're on Week 3 of 12. Push session due today.</p>
+          <a href="#" class="recipe-link">Resume →</a>
+        </div>
+      </article>
+
+      <article class="recipe-card">
+        <div class="recipe-img"></div>
+        <div class="recipe-body">
+          <span class="recipe-tag">Saved · CookBook</span>
+          <h3>Mass Gainer Oats</h3>
+          <p>Bookmarked 4 days ago.</p>
+          <a href="cookbook.html" class="recipe-link">Open →</a>
+        </div>
+      </article>
+
+      <article class="recipe-card">
+        <div class="recipe-img"></div>
+        <div class="recipe-body">
+          <span class="recipe-tag">Reminder</span>
+          <h3>Log this week's progress</h3>
+          <p>Photos + weigh-in keep the framework honest.</p>
+          <a href="progress.html" class="recipe-link">Log Now →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="foryou-section">
+    <h3>From the community</h3>
+    <div class="recipe-grid">
+      <article class="recipe-card">
+        <div class="recipe-img"></div>
+        <div class="recipe-body">
+          <span class="recipe-tag">PR · Strength</span>
+          <h3>"315 squat after 6 months"</h3>
+          <p>Marcus T. — Aesthetics Framework, Week 24.</p>
+          <a href="progress.html" class="recipe-link">Read story →</a>
+        </div>
+      </article>
+
+      <article class="recipe-card">
+        <div class="recipe-img"></div>
+        <div class="recipe-body">
+          <span class="recipe-tag">Transformation</span>
+          <h3>"Lost 28 lbs, gained confidence"</h3>
+          <p>Sara K. — 16 weeks of consistency.</p>
+          <a href="progress.html" class="recipe-link">Read story →</a>
+        </div>
+      </article>
+
+      <article class="recipe-card">
+        <div class="recipe-img"></div>
+        <div class="recipe-body">
+          <span class="recipe-tag">Mindset</span>
+          <h3>"I stopped chasing perfect"</h3>
+          <p>David L. — On letting the framework do the work.</p>
+          <a href="progress.html" class="recipe-link">Read story →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

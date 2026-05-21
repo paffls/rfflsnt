@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CookBook — RFFLSNT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo">RFFLSNT</a>
+  <button class="nav-toggle" aria-label="Open menu" id="nav-open">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+      <line x1="4" y1="8" x2="20" y2="8"/>
+      <line x1="4" y1="16" x2="20" y2="16"/>
+    </svg>
+  </button>
+</header>
+
+<div class="menu-overlay" id="menu-overlay"></div>
+
+<main class="page-wide">
+  <a href="index.html" class="back-link">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="15 18 9 12 15 6"/></svg>
+    Home
+  </a>
+
+  <div class="page-head-center">
+    <div class="page-head-circle">
+      <svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h12v18H6a2 2 0 01-2-2zM8 7h8M8 11h8"/></svg>
+    </div>
+    <h1>CookBook</h1>
+    <p>Macros calculated. Prep times honest. Built for the framework.</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter active" data-filter="all">All</button>
+    <button class="filter" data-filter="cut">Cutting</button>
+    <button class="filter" data-filter="bulk">Bulking</button>
+    <button class="filter" data-filter="protein">High Protein</button>
+    <button class="filter" data-filter="vegan">Vegan</button>
+  </div>
+
+  <div class="recipe-grid">
+    <article class="recipe-card" data-tag="protein cut">
+      <div class="recipe-img"></div>
+      <div class="recipe-body">
+        <span class="recipe-tag">High Protein · Cutting</span>
+        <h3>Garlic Honey Chicken Bowl</h3>
+        <ul class="macros">
+          <li><strong>520</strong>kcal</li>
+          <li><strong>52g</strong>P</li>
+          <li><strong>48g</strong>C</li>
+          <li><strong>12g</strong>F</li>
+        </ul>
+        <p>15-min prep. Chicken breast, jasmine rice, broccoli, garlic-honey-soy glaze.</p>
+        <a href="#" class="recipe-link">View Recipe →</a>
+      </div>
+    </article>
+
+    <article class="recipe-card" data-tag="bulk protein">
+      <div class="recipe-img"></div>
+      <div class="recipe-body">
+        <span class="recipe-tag">Bulking · High Protein</span>
+        <h3>Steak &amp; Sweet Potato</h3>
+        <ul class="macros">
+          <li><strong>820</strong>kcal</li>
+          <li><strong>58g</strong>P</li>
+          <li><strong>72g</strong>C</li>
+          <li><strong>32g</strong>F</li>
+        </ul>
+        <p>One-pan calorie-dense bulker. Sirloin, roasted sweet potato, peppers, chimichurri.</p>
+        <a href="#" class="recipe-link">View Recipe →</a>
+      </div>
+    </article>
+
+    <article class="recipe-card" data-tag="cut vegan">
+      <div class="recipe-img"></div>
+      <div class="recipe-body">
+        <span class="recipe-tag">Vegan · Cutting</span>
+        <h3>Tofu Crunch Bowl</h3>
+        <ul class="macros">
+          <li><strong>460</strong>kcal</li>
+          <li><strong>34g</strong>P</li>
+          <li><strong>42g</strong>C</li>
+          <li><strong>14g</strong>F</li>
+        </ul>
+        <p>Crispy baked tofu, edamame, quinoa, peanut-lime dressing.</p>
+        <a href="#" class="recipe-link">View Recipe →</a>
+      </div>
+    </article>
+
+    <article class="recipe-card" data-tag="protein bulk">
+      <div class="recipe-img"></div>
+      <div class="recipe-body">
+        <span class="recipe-tag">High Protein · Bulking</span>
+        <h3>Mass Gainer Oats</h3>
+        <ul class="macros">
+          <li><strong>740</strong>kcal</li>
+          <li><strong>48g</strong>P</li>
+          <li><strong>92g</strong>C</li>
+          <li><strong>20g</strong>F</li>
+        </ul>
+        <p>Overnight oats, banana, peanut butter, whey, honey. 5-min prep night before.</p>
+        <a href="#" class="recipe-link">View Recipe →</a>
+      </div>
+    </article>
+
+    <article class="recipe-card" data-tag="cut protein">
+      <div class="recipe-img"></div>
+      <div class="recipe-body">
+        <span class="recipe-tag">Cutting · High Protein</span>
+        <h3>Lemon Pepper Cod</h3>
+        <ul class="macros">
+          <li><strong>390</strong>kcal</li>
+          <li><strong>46g</strong>P</li>
+          <li><strong>28g</strong>C</li>
+          <li><strong>8g</strong>F</li>
+        </ul>
+        <p>Baked cod, asparagus, jasmine rice. 20 minutes total. Super lean.</p>
+        <a href="#" class="recipe-link">View Recipe →</a>
+      </div>
+    </article>
+
+    <article class="recipe-card" data-tag="vegan protein">
+      <div class="recipe-img"></div>
+      <div class="recipe-body">
+        <span class="recipe-tag">Vegan · High Protein</span>
+        <h3>Lentil Power Stew</h3>
+        <ul class="macros">
+          <li><strong>560</strong>kcal</li>
+          <li><strong>32g</strong>P</li>
+          <li><strong>78g</strong>C</li>
+          <li><strong>10g</strong>F</li>
+        </ul>
+        <p>Red lentils, chickpeas, tomato, spinach. Meal-preps for 4 days.</p>
+        <a href="#" class="recipe-link">View Recipe →</a>
+      </div>
+    </article>
+
+    <article class="recipe-card" data-tag="cut">
+      <div class="recipe-img"></div>
+      <div class="recipe-body">
+        <span class="recipe-tag">Cutting</span>
+        <h3>Greek Yogurt Bowl</h3>
+        <ul class="macros">
+          <li><strong>310</strong>kcal</li>
+          <li><strong>28g</strong>P</li>
+          <li><strong>32g</strong>C</li>
+          <li><strong>6g</strong>F</li>
+        </ul>
+        <p>Greek yogurt, berries, almonds, honey. 3 minutes. Breakfast or post-workout.</p>
+        <a href="#" class="recipe-link">View Recipe →</a>
+      </div>
+    </article>
+
+    <article class="recipe-card" data-tag="bulk">
+      <div class="recipe-img"></div>
+      <div class="recipe-body">
+        <span class="recipe-tag">Bulking</span>
+        <h3>Beef &amp; Bean Burrito Bowl</h3>
+        <ul class="macros">
+          <li><strong>780</strong>kcal</li>
+          <li><strong>54g</strong>P</li>
+          <li><strong>82g</strong>C</li>
+          <li><strong>22g</strong>F</li>
+        </ul>
+        <p>Lean ground beef, black beans, rice, avocado, salsa, cheese.</p>
+        <a href="#" class="recipe-link">View Recipe →</a>
+      </div>
+    </article>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

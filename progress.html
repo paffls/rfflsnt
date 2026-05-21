@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Progress — RFFLSNT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo">RFFLSNT</a>
+  <button class="nav-toggle" aria-label="Open menu" id="nav-open">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+      <line x1="4" y1="8" x2="20" y2="8"/>
+      <line x1="4" y1="16" x2="20" y2="16"/>
+    </svg>
+  </button>
+</header>
+
+<div class="menu-overlay" id="menu-overlay"></div>
+
+<main class="page-wide">
+  <a href="index.html" class="back-link">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="15 18 9 12 15 6"/></svg>
+    Home
+  </a>
+
+  <div class="page-head-center">
+    <div class="page-head-circle">
+      <svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6l1.5-2h5L16 6"/></svg>
+    </div>
+    <h1>My Progress</h1>
+    <p>Document the work. Share the journey. Inspire the next one.</p>
+  </div>
+
+  <div class="progress-toolbar">
+    <div class="filters" style="margin-bottom:0;">
+      <button class="filter active" data-pfilter="all">All</button>
+      <button class="filter" data-pfilter="Transformation">Transformation</button>
+      <button class="filter" data-pfilter="PR / Strength">PRs</button>
+      <button class="filter" data-pfilter="Weight loss">Weight loss</button>
+      <button class="filter" data-pfilter="Muscle gain">Muscle gain</button>
+      <button class="filter" data-pfilter="Mindset win">Mindset</button>
+    </div>
+    <button id="open-post" class="btn btn-primary">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      Post Progress
+    </button>
+  </div>
+
+  <dialog id="post-modal" class="modal">
+    <form id="post-form" class="modal-form">
+      <div class="modal-header">
+        <h2>Share progress</h2>
+        <button type="button" class="close" id="close-modal" aria-label="Close">×</button>
+      </div>
+
+      <div class="field">
+        <label for="post-name">Your name</label>
+        <input id="post-name" name="name" type="text" required maxlength="40" />
+      </div>
+
+      <div class="field">
+        <label for="post-title">Headline</label>
+        <input id="post-title" name="title" type="text" required maxlength="80"
+          placeholder="Hit a 315 squat after 6 months" />
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="post-category">Category</label>
+          <select id="post-category" name="category" required>
+            <option value="">Select…</option>
+            <option>Transformation</option>
+            <option>PR / Strength</option>
+            <option>Weight loss</option>
+            <option>Muscle gain</option>
+            <option>Mindset win</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="post-weeks">Weeks coached</label>
+          <input id="post-weeks" name="weeks" type="number" min="1" max="200" placeholder="12" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="post-photo">Photo (optional)</label>
+        <input id="post-photo" name="photo" type="file" accept="image/*" />
+        <p class="fine">Stored locally on your device.</p>
+      </div>
+
+      <div class="field">
+        <label for="post-story">Your story</label>
+        <textarea id="post-story" name="story" rows="5" required maxlength="800"
+          placeholder="What changed? What worked? What would you tell your past self?"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-large">Post to the wall</button>
+    </form>
+  </dialog>
+
+  <section id="progress-grid" class="progress-grid"></section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Book a Call — RFFLSNT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="logo">RFFLSNT</a>
+  <button class="nav-toggle" aria-label="Open menu" id="nav-open">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+      <line x1="4" y1="8" x2="20" y2="8"/>
+      <line x1="4" y1="16" x2="20" y2="16"/>
+    </svg>
+  </button>
+</header>
+
+<div class="menu-overlay" id="menu-overlay"></div>
+
+<main class="page">
+  <a href="index.html" class="back-link">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="15 18 9 12 15 6"/></svg>
+    Home
+  </a>
+
+  <div class="page-head-center">
+    <div class="page-head-circle">
+      <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg>
+    </div>
+    <h1>Book a Call</h1>
+    <p>Schedule a one-on-one consultation to discuss your physique goals, training plan, and nutrition strategy.</p>
+  </div>
+
+  <form id="book-form">
+    <p class="section-label">About You</p>
+
+    <div class="field">
+      <label for="b-name">Full name</label>
+      <input id="b-name" name="name" type="text" required />
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="b-email">Email</label>
+        <input id="b-email" name="email" type="email" required />
+      </div>
+      <div class="field">
+        <label for="b-age">Age</label>
+        <input id="b-age" name="age" type="number" min="16" max="99" required />
+      </div>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="b-height">Height</label>
+        <input id="b-height" name="height" type="text" placeholder='5&#39;10" / 178cm' />
+      </div>
+      <div class="field">
+        <label for="b-weight">Current weight</label>
+        <input id="b-weight" name="weight" type="text" placeholder="175 lbs" />
+      </div>
+    </div>
+
+    <p class="section-label" style="margin-top: 2.4rem;">Training</p>
+
+    <div class="field">
+      <label for="b-goal">Primary goal</label>
+      <select id="b-goal" name="goal" required>
+        <option value="">Select…</option>
+        <option>Lose fat / cut</option>
+        <option>Build muscle / bulk</option>
+        <option>Body recomposition</option>
+        <option>Strength &amp; performance</option>
+        <option>Competition prep</option>
+        <option>General health</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="b-exp">Experience level</label>
+      <select id="b-exp" name="experience" required>
+        <option value="">Select…</option>
+        <option>Brand new to lifting</option>
+        <option>Less than 1 year</option>
+        <option>1–3 years</option>
+        <option>3+ years</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>Training days per week</label>
+      <div class="chip-group">
+        <label><input type="radio" name="days" value="2-3" required /><span>2–3</span></label>
+        <label><input type="radio" name="days" value="4" /><span>4</span></label>
+        <label><input type="radio" name="days" value="5" /><span>5</span></label>
+        <label><input type="radio" name="days" value="6+" /><span>6+</span></label>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="b-equipment">Equipment access</label>
+      <select id="b-equipment" name="equipment" required>
+        <option value="">Select…</option>
+        <option>Full commercial gym</option>
+        <option>Home gym (barbell + rack)</option>
+        <option>Dumbbells / bands only</option>
+        <option>Bodyweight only</option>
+      </select>
+    </div>
+
+    <p class="section-label" style="margin-top: 2.4rem;">Tell me more</p>
+
+    <div class="field">
+      <label for="b-story">Goals &amp; struggles</label>
+      <textarea id="b-story" name="story" rows="5" required
+        placeholder="What have you tried? What's blocking you? Where do you want to be in 6 months?"></textarea>
+    </div>
+
+    <div class="field">
+      <label for="b-injuries">Any injuries or limitations?</label>
+      <textarea id="b-injuries" name="injuries" rows="2"
+        placeholder="Knee, shoulder, lower back, etc."></textarea>
+    </div>
+
+    <div class="field checkbox-field">
+      <label>
+        <input type="checkbox" name="consent" required />
+        <span>I'm ready to invest in coaching and commit for at least 3 months.</span>
+      </label>
+    </div>
+
+    <button type="submit" class="btn btn-primary btn-large">Submit Application</button>
+    <p class="fine">Every application is read personally. Response within 48 hours.</p>
+  </form>
+</main>
+
+<div id="form-success" class="form-success" hidden>
+  <div class="success-card">
+    <div class="check-icon">
+      <svg viewBox="0 0 24 24"><polyline points="5 12 10 17 19 7"/></svg>
+    </div>
+    <h2>Application sent.</h2>
+    <p>You'll hear back within 48 hours at the email you provided.</p>
+    <a href="index.html" class="btn">Back to home</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
